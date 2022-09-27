@@ -5,7 +5,7 @@ Jodenbreestraat 25<br>
 Nederland<br>
 <br>
 <br>
-Amsterdam, 26 september 2022<br>
+Amsterdam, 26 september 2022<br><br>
 Onderwerp: debriefing sprint 2: “Ontwerp en bouw een tool die helpt bij het verbeteren van digitale toegankelijkheid van de website van Vervoerregio Amsterdam en partners.“
 <br>
 <br>

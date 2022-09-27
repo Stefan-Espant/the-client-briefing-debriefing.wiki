@@ -15,7 +15,7 @@ Het is ons een genoegen om u de volgende informatie te mogen
 aanbieden voor het maken en leveren van het volgende product:
 <br>
 <br>
-Uitdaging<br>
+**Uitdaging**<br>
 Vervoerregio Amsterdam wil een toegankelijkheids tool om minder toegankelijke websites van vervoersorganisaties te verbeteren.
 <br>
 <br>
